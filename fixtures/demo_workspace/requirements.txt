@@ -1,0 +1,3 @@
+# Fictional unregistered experiment; not a runtime dependency list.
+openai
+transformers

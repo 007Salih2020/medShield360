@@ -1,0 +1,8 @@
+[server]
+port = 8502
+headless = true
+[browser]
+serverAddress = "localhost"
+gatherUsageStats = false
+[theme]
+primaryColor = "#18b9ae"

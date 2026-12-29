@@ -1,0 +1,50 @@
+name: medshield360_unified_agent_prompt_pack
+services:
+  api:
+    build: .
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      BIND_HOST: 0.0.0.0
+      POLICY_MODE: opa
+      OPA_URL: http://opa:8181
+      PROVIDER_MODE: ${PROVIDER_MODE:-mock}
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["demo-data:/srv/data"]
+    depends_on:
+      opa:
+        condition: service_started
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/ready')"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  ui:
+    build: .
+    command: ["streamlit", "run", "ui.py", "--server.address=0.0.0.0", "--server.port=8501"]
+    environment:
+      API_URL: http://api:8000
+      DEMO_RUNTIME: docker
+    ports: ["127.0.0.1:8502:8501"]
+    depends_on:
+      api:
+        condition: service_healthy
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health')"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+  opa:
+    image: openpolicyagent/opa:1.4.2-static
+    user: "10001:10001"
+    command: ["run", "--server", "--addr=0.0.0.0:8181", "/policies"]
+    volumes: ["./policies/rego:/policies:ro"]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+volumes:
+  demo-data:

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="100" viewBox="0 0 440 100" role="img" aria-labelledby="title desc">
+<title id="title">MedShield 360</title><desc id="desc">A teal protective shield with a white medical cross and an orbit representing continuous assurance.</desc>
+<defs><linearGradient id="shield" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#18b9ae"/><stop offset="1" stop-color="#126d98"/></linearGradient></defs>
+<rect width="440" height="100" rx="18" fill="#10243c"/>
+<path d="M51 18 76 27v22c0 17-12 29-25 35-13-6-25-18-25-35V27Z" fill="url(#shield)"/>
+<path d="M46 34h10v11h11v10H56v11H46V55H35V45h11Z" fill="#fff"/>
+<path d="M20 68C8 43 23 12 50 10M82 32c13 26-2 55-30 59" fill="none" stroke="#77e1d4" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="50" cy="10" r="3.5" fill="#77e1d4"/>
+<text x="105" y="48" fill="#f5f9ff" font-family="Arial, sans-serif" font-size="29" font-weight="700">MedShield <tspan fill="#77e1d4">360</tspan></text>
+<text x="107" y="72" fill="#b5c8da" font-family="Arial, sans-serif" font-size="11" letter-spacing="1.5">HEALTHCARE AI ASSURANCE</text>
+</svg>

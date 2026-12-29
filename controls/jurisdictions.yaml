@@ -1,0 +1,573 @@
+- framework_id: GDPR
+  jurisdiction: EU
+  type: law
+  reference: Articles 5,6,9,25,28,30,32,33–35 and Chapter V
+  source_url: https://eur-lex.europa.eu/eli/reg/2016/679/oj
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-ID-01
+  - MS-ABAC-02
+  - MS-DATA-05
+  - MS-PHI-06
+  - MS-REGION-07
+  - MS-OUT-10
+  - MS-LOG-15
+  - MS-SOC-16
+  - MS-DPIA-17
+  - MS-DPA-18
+  - MS-RET-19
+  - MS-CONFIG-22
+  business_lines:
+  - hospital
+  - pharma
+  - research
+  scope_note: Illustrative technical crosswalk only. Entity, intended use and legal
+    applicability require qualified review.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests
+- framework_id: BDSG
+  jurisdiction: DE
+  type: law
+  reference: Federal and state scope review
+  source_url: https://www.gesetze-im-internet.de/bdsg_2018/
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-ABAC-02
+  - MS-DATA-05
+  - MS-PHI-06
+  - MS-LOG-15
+  - MS-DPIA-17
+  - MS-DPA-18
+  - MS-RET-19
+  business_lines:
+  - hospital
+  - pharma
+  - research
+  scope_note: Illustrative technical crosswalk only. Entity, intended use and legal
+    applicability require qualified review.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests
+- framework_id: SGB-V-391
+  jurisdiction: DE
+  type: law
+  reference: Hospital IT security
+  source_url: https://www.gesetze-im-internet.de/sgb_5/__391.html
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-ID-01
+  - MS-ABAC-02
+  - MS-AGENT-08
+  - MS-DRIFT-12
+  - MS-LOG-15
+  - MS-SOC-16
+  - MS-BCP-20
+  - MS-CONFIG-22
+  business_lines:
+  - hospital
+  - pharma
+  - research
+  scope_note: Illustrative technical crosswalk only. Entity, intended use and legal
+    applicability require qualified review.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests
+- framework_id: EU-AI-ACT
+  jurisdiction: EU
+  type: conditional law
+  reference: Role, intended use, classification and application dates
+  source_url: https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-AI-03
+  - MS-RISK-04
+  - MS-INJ-09
+  - MS-OUT-10
+  - MS-HUMAN-11
+  - MS-DRIFT-12
+  - MS-PROV-13
+  - MS-RELEASE-14
+  - MS-LOG-15
+  - MS-DPIA-17
+  - MS-DPA-18
+  business_lines:
+  - hospital
+  - pharma
+  - research
+  scope_note: Illustrative technical crosswalk only. Entity, intended use and legal
+    applicability require qualified review.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests
+- framework_id: EHDS
+  jurisdiction: EU
+  type: staged law
+  reference: Article 105 phased application
+  source_url: https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-ABAC-02
+  - MS-DATA-05
+  - MS-LOG-15
+  - MS-DPIA-17
+  - MS-RET-19
+  - MS-INT-21
+  business_lines:
+  - hospital
+  - pharma
+  - research
+  scope_note: Illustrative technical crosswalk only. Entity, intended use and legal
+    applicability require qualified review.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests
+- framework_id: NIS2
+  jurisdiction: EU
+  type: conditional law
+  reference: Entity and national implementation review
+  source_url: https://eur-lex.europa.eu/eli/dir/2022/2555/oj
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-ID-01
+  - MS-AGENT-08
+  - MS-DRIFT-12
+  - MS-PROV-13
+  - MS-LOG-15
+  - MS-SOC-16
+  - MS-DPA-18
+  - MS-BCP-20
+  - MS-CONFIG-22
+  business_lines:
+  - hospital
+  - pharma
+  - research
+  scope_note: Illustrative technical crosswalk only. Entity, intended use and legal
+    applicability require qualified review.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests
+- framework_id: BSIG
+  jurisdiction: DE
+  type: conditional law
+  reference: Entity thresholds and implementation review
+  source_url: https://www.gesetze-im-internet.de/bsig_2009/
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-ID-01
+  - MS-AGENT-08
+  - MS-LOG-15
+  - MS-SOC-16
+  - MS-DPA-18
+  - MS-BCP-20
+  - MS-CONFIG-22
+  business_lines:
+  - hospital
+  - pharma
+  - research
+  scope_note: Illustrative technical crosswalk only. Entity, intended use and legal
+    applicability require qualified review.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests
+- framework_id: MDR-IVDR
+  jurisdiction: EU
+  type: conditional law
+  reference: Intended-use/device determination
+  source_url: https://eur-lex.europa.eu/eli/reg/2017/745/oj
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-RISK-04
+  - MS-OUT-10
+  - MS-HUMAN-11
+  - MS-DRIFT-12
+  - MS-PROV-13
+  - MS-RELEASE-14
+  - MS-LOG-15
+  - MS-BCP-20
+  - MS-INT-21
+  business_lines:
+  - hospital
+  - pharma
+  - research
+  scope_note: Illustrative technical crosswalk only. Entity, intended use and legal
+    applicability require qualified review.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests
+- framework_id: HIPAA-HITECH
+  jurisdiction: US
+  type: conditional law
+  reference: 45 CFR Part 164 Privacy, Security and Breach rules
+  source_url: https://www.hhs.gov/hipaa/for-professionals/index.html
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-ID-01
+  - MS-ABAC-02
+  - MS-DATA-05
+  - MS-PHI-06
+  - MS-REGION-07
+  - MS-LOG-15
+  - MS-SOC-16
+  - MS-DPIA-17
+  - MS-DPA-18
+  - MS-RET-19
+  - MS-BCP-20
+  - MS-CONFIG-22
+  business_lines:
+  - hospital
+  - pharma
+  - research
+  scope_note: Conditional US covered entity/business associate scope; not automatic
+    for a German hospital.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests
+- framework_id: LOPDGDD
+  jurisdiction: ES
+  type: law
+  reference: Organic Law 3/2018
+  source_url: https://www.boe.es/eli/es/lo/2018/12/05/3/con
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-ABAC-02
+  - MS-DATA-05
+  - MS-PHI-06
+  - MS-LOG-15
+  - MS-DPIA-17
+  - MS-DPA-18
+  - MS-RET-19
+  business_lines:
+  - hospital
+  - pharma
+  - research
+  scope_note: Illustrative technical crosswalk only. Entity, intended use and legal
+    applicability require qualified review.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests
+- framework_id: HDS
+  jurisdiction: FR
+  type: conditional assurance
+  reference: Health data hosting scope
+  source_url: https://esante.gouv.fr/produits-services/hds
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-ID-01
+  - MS-ABAC-02
+  - MS-REGION-07
+  - MS-LOG-15
+  - MS-DPA-18
+  - MS-BCP-20
+  - MS-CONFIG-22
+  business_lines:
+  - hospital
+  - pharma
+  - research
+  scope_note: Illustrative technical crosswalk only. Entity, intended use and legal
+    applicability require qualified review.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests
+- framework_id: UK-GDPR-DPA
+  jurisdiction: UK
+  type: law
+  reference: National privacy and NHS scope review
+  source_url: https://www.legislation.gov.uk/ukpga/2018/12/contents
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-ID-01
+  - MS-ABAC-02
+  - MS-DATA-05
+  - MS-PHI-06
+  - MS-HUMAN-11
+  - MS-LOG-15
+  - MS-DPIA-17
+  - MS-DPA-18
+  - MS-RET-19
+  - MS-CONFIG-22
+  business_lines:
+  - hospital
+  - pharma
+  - research
+  scope_note: Illustrative technical crosswalk only. Entity, intended use and legal
+    applicability require qualified review.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests
+- framework_id: ISO-42001
+  jurisdiction: GLOBAL
+  type: voluntary standard
+  reference: AI management system technical mapping
+  source_url: https://www.iso.org/standard/81230.html
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-AI-03
+  - MS-RISK-04
+  - MS-INJ-09
+  - MS-OUT-10
+  - MS-HUMAN-11
+  - MS-DRIFT-12
+  - MS-PROV-13
+  - MS-RELEASE-14
+  - MS-DPIA-17
+  - MS-DPA-18
+  business_lines:
+  - hospital
+  - pharma
+  - research
+  scope_note: Illustrative technical crosswalk only. Entity, intended use and legal
+    applicability require qualified review.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests
+- framework_id: ISO-27001
+  jurisdiction: GLOBAL
+  type: voluntary standard
+  reference: Information security management
+  source_url: https://www.iso.org/standard/27001
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-ID-01
+  - MS-ABAC-02
+  - MS-AI-03
+  - MS-REGION-07
+  - MS-AGENT-08
+  - MS-DRIFT-12
+  - MS-PROV-13
+  - MS-RELEASE-14
+  - MS-LOG-15
+  - MS-SOC-16
+  - MS-DPA-18
+  - MS-RET-19
+  - MS-BCP-20
+  - MS-CONFIG-22
+  business_lines:
+  - hospital
+  - pharma
+  - research
+  scope_note: Illustrative technical crosswalk only. Entity, intended use and legal
+    applicability require qualified review.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests
+- framework_id: NIST-AI-RMF
+  jurisdiction: GLOBAL
+  type: voluntary framework
+  reference: Govern Map Measure Manage
+  source_url: https://www.nist.gov/itl/ai-risk-management-framework
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-AI-03
+  - MS-RISK-04
+  - MS-DATA-05
+  - MS-INJ-09
+  - MS-OUT-10
+  - MS-HUMAN-11
+  - MS-DRIFT-12
+  - MS-PROV-13
+  - MS-RELEASE-14
+  - MS-SOC-16
+  - MS-DPIA-17
+  - MS-DPA-18
+  business_lines:
+  - hospital
+  - pharma
+  - research
+  scope_note: Illustrative technical crosswalk only. Entity, intended use and legal
+    applicability require qualified review.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests
+- framework_id: GxP-ANNEX11
+  jurisdiction: EU
+  type: conditional pharma overlay
+  reference: Computerised systems; validation review
+  source_url: https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-ID-01
+  - MS-HUMAN-11
+  - MS-DRIFT-12
+  - MS-PROV-13
+  - MS-RELEASE-14
+  - MS-LOG-15
+  - MS-DPA-18
+  - MS-RET-19
+  - MS-BCP-20
+  business_lines:
+  - pharma
+  scope_note: Illustrative technical crosswalk only. Entity, intended use and legal
+    applicability require qualified review.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests
+- framework_id: DE-STATE-203
+  jurisdiction: DE
+  type: conditional law
+  reference: State hospital/privacy statutes and professional confidentiality
+  source_url: https://www.gesetze-im-internet.de/stgb/__203.html
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-ID-01
+  - MS-ABAC-02
+  - MS-DATA-05
+  - MS-PHI-06
+  - MS-LOG-15
+  - MS-DPIA-17
+  - MS-DPA-18
+  business_lines:
+  - hospital
+  - pharma
+  - research
+  scope_note: Illustrative technical crosswalk only. Entity, intended use and legal
+    applicability require qualified review.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests
+- framework_id: BSI-C5-B3S
+  jurisdiction: DE
+  type: optional assurance
+  reference: Verify edition and sector applicability
+  source_url: https://www.bsi.bund.de/
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-ID-01
+  - MS-ABAC-02
+  - MS-REGION-07
+  - MS-AGENT-08
+  - MS-DRIFT-12
+  - MS-LOG-15
+  - MS-SOC-16
+  - MS-DPA-18
+  - MS-BCP-20
+  - MS-CONFIG-22
+  business_lines:
+  - hospital
+  - pharma
+  - research
+  scope_note: Illustrative technical crosswalk only. Entity, intended use and legal
+    applicability require qualified review.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests
+- framework_id: FTC-HBNR
+  jurisdiction: US
+  type: conditional law
+  reference: Non-HIPAA consumer health scope
+  source_url: https://www.ftc.gov/legal-library/browse/rules/health-breach-notification-rule
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-DATA-05
+  - MS-PHI-06
+  - MS-LOG-15
+  - MS-SOC-16
+  - MS-DPIA-17
+  - MS-DPA-18
+  business_lines:
+  - hospital
+  - pharma
+  - research
+  scope_note: Illustrative technical crosswalk only. Entity, intended use and legal
+    applicability require qualified review.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests
+- framework_id: ISO-27701-23894
+  jurisdiction: GLOBAL
+  type: voluntary standard
+  reference: Privacy and AI risk management review
+  source_url: https://www.iso.org/
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-AI-03
+  - MS-RISK-04
+  - MS-DATA-05
+  - MS-PHI-06
+  - MS-INJ-09
+  - MS-HUMAN-11
+  - MS-DPIA-17
+  - MS-DPA-18
+  - MS-RET-19
+  business_lines:
+  - hospital
+  - pharma
+  - research
+  scope_note: Illustrative technical crosswalk only. Entity, intended use and legal
+    applicability require qualified review.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests
+- framework_id: NIST-CSF-ATLAS-OWASP
+  jurisdiction: GLOBAL
+  type: security methodology
+  reference: Threat and control methodology
+  source_url: https://www.nist.gov/cyberframework
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-ID-01
+  - MS-ABAC-02
+  - MS-AGENT-08
+  - MS-INJ-09
+  - MS-OUT-10
+  - MS-DRIFT-12
+  - MS-LOG-15
+  - MS-SOC-16
+  - MS-BCP-20
+  business_lines:
+  - hospital
+  - pharma
+  - research
+  scope_note: Illustrative technical crosswalk only. Entity, intended use and legal
+    applicability require qualified review.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests
+- framework_id: DEVICE-STANDARDS
+  jurisdiction: GLOBAL
+  type: conditional standard
+  reference: ISO 13485/14971; IEC 62304/81001-5-1
+  source_url: https://www.iso.org/
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-RISK-04
+  - MS-OUT-10
+  - MS-HUMAN-11
+  - MS-DRIFT-12
+  - MS-PROV-13
+  - MS-RELEASE-14
+  - MS-LOG-15
+  - MS-BCP-20
+  - MS-INT-21
+  business_lines:
+  - hospital
+  - pharma
+  - research
+  scope_note: Illustrative technical crosswalk only. Entity, intended use and legal
+    applicability require qualified review.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests
+- framework_id: DORA
+  jurisdiction: EU
+  type: conditional financial law
+  reference: Financial-sector arrangements only
+  source_url: https://eur-lex.europa.eu/eli/reg/2022/2554/oj
+  legal_review_status: NEEDS_REVIEW
+  control_ids:
+  - MS-ID-01
+  - MS-REGION-07
+  - MS-DRIFT-12
+  - MS-LOG-15
+  - MS-SOC-16
+  - MS-DPA-18
+  - MS-BCP-20
+  - MS-CONFIG-22
+  business_lines:
+  - hospital
+  - pharma
+  - research
+  scope_note: Financial-sector applicability only; not a default healthcare requirement.
+  manual_requirements:
+  - Qualified applicability and current-source review
+  - Organizational policies, contracts and operating evidence beyond software tests

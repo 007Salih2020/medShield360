@@ -1,0 +1,38 @@
+name: Synthetic security gates
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  local-security:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: |
+          python -m venv .venv
+          .venv/bin/pip install -r requirements.lock.txt
+          .venv/bin/python -m scripts.setup
+          mkdir -p .tools
+          curl -fsSL https://github.com/open-policy-agent/opa/releases/download/v1.4.2/opa_linux_amd64_static -o .tools/opa
+          curl -fsSL https://github.com/open-policy-agent/opa/releases/download/v1.4.2/opa_linux_amd64_static.sha256 -o .tools/opa.sha256
+          cd .tools
+          sed 's/opa_linux_amd64_static/opa/' opa.sha256 | sha256sum -c -
+          chmod +x opa
+      - run: make verify
+      - run: make security-check
+      - name: Runtime OPA gates
+        run: |
+          .tools/opa run --server --addr=127.0.0.1:8181 policies/rego > reports/opa-server.log 2>&1 &
+          for attempt in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8181/health; then break; fi
+            sleep 1
+          done
+          POLICY_MODE=opa make demo redteam
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: synthetic-verification
+          path: reports/

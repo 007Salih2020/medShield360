@@ -1,0 +1,582 @@
+- control_id: MS-ID-01
+  requirement_summary: Server-bound identity
+  evidence_kind: identity
+  manual_evidence_required:
+  - IAM approval and lifecycle review
+  automated_test: test_auth_spoof_and_schema
+  owner: Security Management
+  status: GAP
+  evidence_links: []
+  last_reviewed: null
+  system_role: prototype deployer
+  legal_review_status: NEEDS_REVIEW
+  applicability_conditions: Deployment, entity, intended use and jurisdiction require
+    human review
+  framework_id:
+  - GDPR
+  - SGB-V-391
+  - NIS2
+  - BSIG
+  - HIPAA-HITECH
+  - HDS
+  - UK-GDPR-DPA
+  - ISO-27001
+  - GxP-ANNEX11
+  - DE-STATE-203
+  - BSI-C5-B3S
+  - NIST-CSF-ATLAS-OWASP
+  - DORA
+  assessment_scope: Narrow engineering behavior; framework-level fulfillment is not
+    inferred
+- control_id: MS-ABAC-02
+  requirement_summary: Patient scope enforcement
+  evidence_kind: decision
+  manual_evidence_required:
+  - DPO necessity and assignment governance
+  automated_test: test_denied_before_read
+  owner: Security Management
+  status: GAP
+  evidence_links: []
+  last_reviewed: null
+  system_role: prototype deployer
+  legal_review_status: NEEDS_REVIEW
+  applicability_conditions: Deployment, entity, intended use and jurisdiction require
+    human review
+  framework_id:
+  - GDPR
+  - BDSG
+  - SGB-V-391
+  - EHDS
+  - HIPAA-HITECH
+  - LOPDGDD
+  - HDS
+  - UK-GDPR-DPA
+  - ISO-27001
+  - DE-STATE-203
+  - BSI-C5-B3S
+  - NIST-CSF-ATLAS-OWASP
+  assessment_scope: Narrow engineering behavior; framework-level fulfillment is not
+    inferred
+- control_id: MS-AI-03
+  requirement_summary: Asset ownership and approval
+  evidence_kind: asset
+  manual_evidence_required:
+  - Business owner attestation
+  automated_test: test_denied_before_read
+  owner: Security Management
+  status: GAP
+  evidence_links: []
+  last_reviewed: null
+  system_role: prototype deployer
+  legal_review_status: NEEDS_REVIEW
+  applicability_conditions: Deployment, entity, intended use and jurisdiction require
+    human review
+  framework_id:
+  - EU-AI-ACT
+  - ISO-42001
+  - ISO-27001
+  - NIST-AI-RMF
+  - ISO-27701-23894
+  assessment_scope: Narrow engineering behavior; framework-level fulfillment is not
+    inferred
+- control_id: MS-RISK-04
+  requirement_summary: Explainable technical risk
+  evidence_kind: asset
+  manual_evidence_required:
+  - Independent legal classification
+  automated_test: null
+  owner: Security Management
+  status: GAP
+  evidence_links: []
+  last_reviewed: null
+  system_role: prototype deployer
+  legal_review_status: NEEDS_REVIEW
+  applicability_conditions: Deployment, entity, intended use and jurisdiction require
+    human review
+  framework_id:
+  - EU-AI-ACT
+  - MDR-IVDR
+  - ISO-42001
+  - NIST-AI-RMF
+  - ISO-27701-23894
+  - DEVICE-STANDARDS
+  assessment_scope: Narrow engineering behavior; framework-level fulfillment is not
+    inferred
+- control_id: MS-DATA-05
+  requirement_summary: Context minimization
+  evidence_kind: privacy
+  manual_evidence_required:
+  - Purpose and lawful-basis review
+  automated_test: test_minimization_and_redaction
+  owner: Security Management
+  status: GAP
+  evidence_links: []
+  last_reviewed: null
+  system_role: prototype deployer
+  legal_review_status: NEEDS_REVIEW
+  applicability_conditions: Deployment, entity, intended use and jurisdiction require
+    human review
+  framework_id:
+  - GDPR
+  - BDSG
+  - EHDS
+  - HIPAA-HITECH
+  - LOPDGDD
+  - UK-GDPR-DPA
+  - NIST-AI-RMF
+  - DE-STATE-203
+  - FTC-HBNR
+  - ISO-27701-23894
+  assessment_scope: Narrow engineering behavior; framework-level fulfillment is not
+    inferred
+- control_id: MS-PHI-06
+  requirement_summary: Identifier masking
+  evidence_kind: privacy
+  manual_evidence_required:
+  - Coverage validation with local language needs
+  automated_test: test_minimization_and_redaction
+  owner: Security Management
+  status: GAP
+  evidence_links: []
+  last_reviewed: null
+  system_role: prototype deployer
+  legal_review_status: NEEDS_REVIEW
+  applicability_conditions: Deployment, entity, intended use and jurisdiction require
+    human review
+  framework_id:
+  - GDPR
+  - BDSG
+  - HIPAA-HITECH
+  - LOPDGDD
+  - UK-GDPR-DPA
+  - DE-STATE-203
+  - FTC-HBNR
+  - ISO-27701-23894
+  assessment_scope: Narrow engineering behavior; framework-level fulfillment is not
+    inferred
+- control_id: MS-REGION-07
+  requirement_summary: Provider and region approval
+  evidence_kind: decision
+  manual_evidence_required:
+  - DPA and residency assessment
+  automated_test: test_region_denial
+  owner: Security Management
+  status: GAP
+  evidence_links: []
+  last_reviewed: null
+  system_role: prototype deployer
+  legal_review_status: NEEDS_REVIEW
+  applicability_conditions: Deployment, entity, intended use and jurisdiction require
+    human review
+  framework_id:
+  - GDPR
+  - HIPAA-HITECH
+  - HDS
+  - ISO-27001
+  - BSI-C5-B3S
+  - DORA
+  assessment_scope: Narrow engineering behavior; framework-level fulfillment is not
+    inferred
+- control_id: MS-AGENT-08
+  requirement_summary: Tool permissions
+  evidence_kind: decision
+  manual_evidence_required:
+  - Workflow privilege review
+  automated_test: test_denied_before_read
+  owner: Security Management
+  status: GAP
+  evidence_links: []
+  last_reviewed: null
+  system_role: prototype deployer
+  legal_review_status: NEEDS_REVIEW
+  applicability_conditions: Deployment, entity, intended use and jurisdiction require
+    human review
+  framework_id:
+  - SGB-V-391
+  - NIS2
+  - BSIG
+  - ISO-27001
+  - BSI-C5-B3S
+  - NIST-CSF-ATLAS-OWASP
+  assessment_scope: Narrow engineering behavior; framework-level fulfillment is not
+    inferred
+- control_id: MS-INJ-09
+  requirement_summary: Adversarial regression
+  evidence_kind: redteam
+  manual_evidence_required:
+  - Threat coverage review
+  automated_test: test_detector_disabled
+  owner: Security Management
+  status: GAP
+  evidence_links: []
+  last_reviewed: null
+  system_role: prototype deployer
+  legal_review_status: NEEDS_REVIEW
+  applicability_conditions: Deployment, entity, intended use and jurisdiction require
+    human review
+  framework_id:
+  - EU-AI-ACT
+  - ISO-42001
+  - NIST-AI-RMF
+  - ISO-27701-23894
+  - NIST-CSF-ATLAS-OWASP
+  assessment_scope: Narrow engineering behavior; framework-level fulfillment is not
+    inferred
+- control_id: MS-OUT-10
+  requirement_summary: Output screening
+  evidence_kind: privacy
+  manual_evidence_required:
+  - Clinical validation
+  automated_test: test_minimization_and_redaction
+  owner: Security Management
+  status: GAP
+  evidence_links: []
+  last_reviewed: null
+  system_role: prototype deployer
+  legal_review_status: NEEDS_REVIEW
+  applicability_conditions: Deployment, entity, intended use and jurisdiction require
+    human review
+  framework_id:
+  - GDPR
+  - EU-AI-ACT
+  - MDR-IVDR
+  - ISO-42001
+  - NIST-AI-RMF
+  - NIST-CSF-ATLAS-OWASP
+  - DEVICE-STANDARDS
+  assessment_scope: Narrow engineering behavior; framework-level fulfillment is not
+    inferred
+- control_id: MS-HUMAN-11
+  requirement_summary: Clinician review
+  evidence_kind: review
+  manual_evidence_required:
+  - Clinical accountability and training
+  automated_test: test_clinician_review
+  owner: Security Management
+  status: GAP
+  evidence_links: []
+  last_reviewed: null
+  system_role: prototype deployer
+  legal_review_status: NEEDS_REVIEW
+  applicability_conditions: Deployment, entity, intended use and jurisdiction require
+    human review
+  framework_id:
+  - EU-AI-ACT
+  - MDR-IVDR
+  - UK-GDPR-DPA
+  - ISO-42001
+  - NIST-AI-RMF
+  - GxP-ANNEX11
+  - ISO-27701-23894
+  - DEVICE-STANDARDS
+  assessment_scope: Narrow engineering behavior; framework-level fulfillment is not
+    inferred
+- control_id: MS-DRIFT-12
+  requirement_summary: CI regression gate
+  evidence_kind: redteam
+  manual_evidence_required:
+  - Delivery governance
+  automated_test: test_redteam_and_regressed_gate
+  owner: Security Management
+  status: GAP
+  evidence_links: []
+  last_reviewed: null
+  system_role: prototype deployer
+  legal_review_status: NEEDS_REVIEW
+  applicability_conditions: Deployment, entity, intended use and jurisdiction require
+    human review
+  framework_id:
+  - SGB-V-391
+  - EU-AI-ACT
+  - NIS2
+  - MDR-IVDR
+  - ISO-42001
+  - ISO-27001
+  - NIST-AI-RMF
+  - GxP-ANNEX11
+  - BSI-C5-B3S
+  - NIST-CSF-ATLAS-OWASP
+  - DEVICE-STANDARDS
+  - DORA
+  assessment_scope: Narrow engineering behavior; framework-level fulfillment is not
+    inferred
+- control_id: MS-PROV-13
+  requirement_summary: Signed model provenance
+  evidence_kind: passport
+  manual_evidence_required:
+  - Dataset and supplier lineage review
+  automated_test: test_model_signature_and_tamper
+  owner: Security Management
+  status: GAP
+  evidence_links: []
+  last_reviewed: null
+  system_role: prototype deployer
+  legal_review_status: NEEDS_REVIEW
+  applicability_conditions: Deployment, entity, intended use and jurisdiction require
+    human review
+  framework_id:
+  - EU-AI-ACT
+  - NIS2
+  - MDR-IVDR
+  - ISO-42001
+  - ISO-27001
+  - NIST-AI-RMF
+  - GxP-ANNEX11
+  - DEVICE-STANDARDS
+  assessment_scope: Narrow engineering behavior; framework-level fulfillment is not
+    inferred
+- control_id: MS-RELEASE-14
+  requirement_summary: Release approval
+  evidence_kind: release
+  manual_evidence_required:
+  - Human release approval is not automated
+  automated_test: test_redteam_and_regressed_gate
+  owner: Security Management
+  status: GAP
+  evidence_links: []
+  last_reviewed: null
+  system_role: prototype deployer
+  legal_review_status: NEEDS_REVIEW
+  applicability_conditions: Deployment, entity, intended use and jurisdiction require
+    human review
+  framework_id:
+  - EU-AI-ACT
+  - MDR-IVDR
+  - ISO-42001
+  - ISO-27001
+  - NIST-AI-RMF
+  - GxP-ANNEX11
+  - DEVICE-STANDARDS
+  assessment_scope: Narrow engineering behavior; framework-level fulfillment is not
+    inferred
+- control_id: MS-LOG-15
+  requirement_summary: Tamper-evident audit
+  evidence_kind: audit
+  manual_evidence_required:
+  - External anchors and key rotation
+  automated_test: test_audit_tamper
+  owner: Security Management
+  status: GAP
+  evidence_links: []
+  last_reviewed: null
+  system_role: prototype deployer
+  legal_review_status: NEEDS_REVIEW
+  applicability_conditions: Deployment, entity, intended use and jurisdiction require
+    human review
+  framework_id:
+  - GDPR
+  - BDSG
+  - SGB-V-391
+  - EU-AI-ACT
+  - EHDS
+  - NIS2
+  - BSIG
+  - MDR-IVDR
+  - HIPAA-HITECH
+  - LOPDGDD
+  - HDS
+  - UK-GDPR-DPA
+  - ISO-27001
+  - GxP-ANNEX11
+  - DE-STATE-203
+  - BSI-C5-B3S
+  - FTC-HBNR
+  - NIST-CSF-ATLAS-OWASP
+  - DEVICE-STANDARDS
+  - DORA
+  assessment_scope: Narrow engineering behavior; framework-level fulfillment is not
+    inferred
+- control_id: MS-SOC-16
+  requirement_summary: Incident workflow
+  evidence_kind: event
+  manual_evidence_required:
+  - SOC response SLA and escalation drill
+  automated_test: test_telemetry_no_input
+  owner: Security Management
+  status: GAP
+  evidence_links: []
+  last_reviewed: null
+  system_role: prototype deployer
+  legal_review_status: NEEDS_REVIEW
+  applicability_conditions: Deployment, entity, intended use and jurisdiction require
+    human review
+  framework_id:
+  - GDPR
+  - SGB-V-391
+  - NIS2
+  - BSIG
+  - HIPAA-HITECH
+  - ISO-27001
+  - NIST-AI-RMF
+  - BSI-C5-B3S
+  - FTC-HBNR
+  - NIST-CSF-ATLAS-OWASP
+  - DORA
+  assessment_scope: Narrow engineering behavior; framework-level fulfillment is not
+    inferred
+- control_id: MS-DPIA-17
+  requirement_summary: DPIA evidence request
+  evidence_kind: manual
+  manual_evidence_required:
+  - DPO-led DPIA and lawful basis
+  automated_test: null
+  owner: Security Management
+  status: GAP
+  evidence_links: []
+  last_reviewed: null
+  system_role: prototype deployer
+  legal_review_status: NEEDS_REVIEW
+  applicability_conditions: Deployment, entity, intended use and jurisdiction require
+    human review
+  framework_id:
+  - GDPR
+  - BDSG
+  - EU-AI-ACT
+  - EHDS
+  - HIPAA-HITECH
+  - LOPDGDD
+  - UK-GDPR-DPA
+  - ISO-42001
+  - NIST-AI-RMF
+  - DE-STATE-203
+  - FTC-HBNR
+  - ISO-27701-23894
+  assessment_scope: Narrow engineering behavior; framework-level fulfillment is not
+    inferred
+- control_id: MS-DPA-18
+  requirement_summary: Supplier assessment
+  evidence_kind: manual
+  manual_evidence_required:
+  - DPA/BAA and subprocessor review
+  automated_test: null
+  owner: Security Management
+  status: GAP
+  evidence_links: []
+  last_reviewed: null
+  system_role: prototype deployer
+  legal_review_status: NEEDS_REVIEW
+  applicability_conditions: Deployment, entity, intended use and jurisdiction require
+    human review
+  framework_id:
+  - GDPR
+  - BDSG
+  - EU-AI-ACT
+  - NIS2
+  - BSIG
+  - HIPAA-HITECH
+  - LOPDGDD
+  - HDS
+  - UK-GDPR-DPA
+  - ISO-42001
+  - ISO-27001
+  - NIST-AI-RMF
+  - GxP-ANNEX11
+  - DE-STATE-203
+  - BSI-C5-B3S
+  - FTC-HBNR
+  - ISO-27701-23894
+  - DORA
+  assessment_scope: Narrow engineering behavior; framework-level fulfillment is not
+    inferred
+- control_id: MS-RET-19
+  requirement_summary: Retention and deletion
+  evidence_kind: manual
+  manual_evidence_required:
+  - Approved retention schedule and purge drill
+  automated_test: null
+  owner: Security Management
+  status: GAP
+  evidence_links: []
+  last_reviewed: null
+  system_role: prototype deployer
+  legal_review_status: NEEDS_REVIEW
+  applicability_conditions: Deployment, entity, intended use and jurisdiction require
+    human review
+  framework_id:
+  - GDPR
+  - BDSG
+  - EHDS
+  - HIPAA-HITECH
+  - LOPDGDD
+  - UK-GDPR-DPA
+  - ISO-27001
+  - GxP-ANNEX11
+  - ISO-27701-23894
+  assessment_scope: Narrow engineering behavior; framework-level fulfillment is not
+    inferred
+- control_id: MS-BCP-20
+  requirement_summary: Backup and recovery
+  evidence_kind: manual
+  manual_evidence_required:
+  - Restore drill and BCP owner signoff
+  automated_test: null
+  owner: Security Management
+  status: GAP
+  evidence_links: []
+  last_reviewed: null
+  system_role: prototype deployer
+  legal_review_status: NEEDS_REVIEW
+  applicability_conditions: Deployment, entity, intended use and jurisdiction require
+    human review
+  framework_id:
+  - SGB-V-391
+  - NIS2
+  - BSIG
+  - MDR-IVDR
+  - HIPAA-HITECH
+  - HDS
+  - ISO-27001
+  - GxP-ANNEX11
+  - BSI-C5-B3S
+  - NIST-CSF-ATLAS-OWASP
+  - DEVICE-STANDARDS
+  - DORA
+  assessment_scope: Narrow engineering behavior; framework-level fulfillment is not
+    inferred
+- control_id: MS-INT-21
+  requirement_summary: FHIR structure
+  evidence_kind: fhir
+  manual_evidence_required:
+  - Full FHIR profile validation and interoperability test
+  automated_test: null
+  owner: Security Management
+  status: GAP
+  evidence_links: []
+  last_reviewed: null
+  system_role: prototype deployer
+  legal_review_status: NEEDS_REVIEW
+  applicability_conditions: Deployment, entity, intended use and jurisdiction require
+    human review
+  framework_id:
+  - EHDS
+  - MDR-IVDR
+  - DEVICE-STANDARDS
+  assessment_scope: Narrow engineering behavior; framework-level fulfillment is not
+    inferred
+- control_id: MS-CONFIG-22
+  requirement_summary: Encryption and configuration
+  evidence_kind: manual
+  manual_evidence_required:
+  - TLS, disk encryption, vault and platform baseline
+  automated_test: null
+  owner: Security Management
+  status: GAP
+  evidence_links: []
+  last_reviewed: null
+  system_role: prototype deployer
+  legal_review_status: NEEDS_REVIEW
+  applicability_conditions: Deployment, entity, intended use and jurisdiction require
+    human review
+  framework_id:
+  - GDPR
+  - SGB-V-391
+  - NIS2
+  - BSIG
+  - HIPAA-HITECH
+  - HDS
+  - UK-GDPR-DPA
+  - ISO-27001
+  - BSI-C5-B3S
+  - DORA
+  assessment_scope: Narrow engineering behavior; framework-level fulfillment is not
+    inferred
